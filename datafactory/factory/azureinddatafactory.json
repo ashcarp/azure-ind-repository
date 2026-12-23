@@ -1,0 +1,16 @@
+{
+	"name": "azureinddatafactory",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "centralindia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "b39725a2-27fd-4fde-a790-dc32469113f8",
+		"tenantId": "dd666012-2145-4d07-89d2-68bbc028f43e"
+	}
+}
