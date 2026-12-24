@@ -704,7 +704,7 @@
 							"headers": {},
 							"url": "https://prod-08.centralindia.logic.azure.com:443/workflows/91df6abc1a714ed2a3b85c08ee2a32d0/triggers/When_an_HTTP_request_is_received/paths/invoke?api-version=2016-10-01&sp=%2Ftriggers%2FWhen_an_HTTP_request_is_received%2Frun&sv=1.0&sig=e4kh1_5A56sqe63o5VwGcpIFbkml9iiC0R9J2FuLNC0",
 							"body": {
-								"value": "{\n    \"pipelineName\" : \"@{pipeline().Pipeline}\",\n    \"status\": \"Succeeded\",\n    \"runId\": \"@{pipeline().RunId}\",\n    \"time\" : @{utcNow()}\n\n}",
+								"value": "{\n    \"pipelineName\" : \"@{pipeline().Pipeline}\",\n    \"status\": \"Succeeded\",\n    \"runId\": \"@{pipeline().RunId}\",\n    \"time\" : \"@{utcNow()}\"\n\n}",
 								"type": "Expression"
 							}
 						}
@@ -733,7 +733,7 @@
 							"headers": {},
 							"url": "https://prod-08.centralindia.logic.azure.com:443/workflows/91df6abc1a714ed2a3b85c08ee2a32d0/triggers/When_an_HTTP_request_is_received/paths/invoke?api-version=2016-10-01&sp=%2Ftriggers%2FWhen_an_HTTP_request_is_received%2Frun&sv=1.0&sig=e4kh1_5A56sqe63o5VwGcpIFbkml9iiC0R9J2FuLNC0",
 							"body": {
-								"value": "{\n    \"pipelineName\" : \"@{pipeline().Pipeline}\",\n    \"status\": \"Failed\",\n    \"runId\": \"@{pipeline().RunId}\",\n    \"time\" : @{utcNow()}\n\n}",
+								"value": "{\n    \"pipelineName\" : \"@{pipeline().Pipeline}\",\n    \"status\": \"Failed\",\n    \"runId\": \"@{pipeline().RunId}\",\n    \"time\" : \"@{utcNow()}\"\n\n}",
 								"type": "Expression"
 							}
 						}
