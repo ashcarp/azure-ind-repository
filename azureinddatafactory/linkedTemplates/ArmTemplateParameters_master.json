@@ -1,0 +1,30 @@
+{
+	"$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+	"contentVersion": "1.0.0.0",
+	"parameters": {
+		"factoryName": {
+			"value": "azureinddatafactory"
+		},
+		"AzureDataLakeStorage1_accountKey": {
+			"value": ""
+		},
+		"FileLocation_password": {
+			"value": ""
+		},
+		"AzureDataLakeStorage1_properties_typeProperties_url": {
+			"value": "https://azureindst.dfs.core.windows.net/"
+		},
+		"FileLocation_properties_typeProperties_host": {
+			"value": "C:\\Users\\Ashish Gaurav\\Downloads\\CRM+Sales+Opportunities"
+		},
+		"FileLocation_properties_typeProperties_userId": {
+			"value": "DESKTOP-F2HAIND\\ashish gaurav"
+		},
+		"containerUri": {
+			"value": ""
+		},
+		"containerSasToken": {
+			"value": ""
+		}
+	}
+}
